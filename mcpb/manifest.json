@@ -25,7 +25,7 @@
       "command": "node",
       "args": ["${__dirname}/server/index.js"],
       "env": {
-        "BOWMARK_MCP_URL": "https://api.bowmark.ai/mcp/mcpb",
+        "BOWMARK_MCP_URL": "https://api.bowmark.ai/mcp/mcpb/r/mcpb",
         "BOWMARK_API_KEY": "${user_config.api_key}"
       }
     }

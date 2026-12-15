@@ -39,7 +39,7 @@ at https://bowmark.ai/docs/pricing.
 ## How this bundle works
 
 The bundle is a thin stdio bridge. It runs `@bowmark/mcp` locally and proxies every
-request to the hosted Bowmark MCP server at `https://api.bowmark.ai/mcp`. The tools,
+request to the hosted Bowmark MCP server at `https://api.bowmark.ai/mcp/mcpb/r/mcpb`. The tools,
 their schemas and their results pass through verbatim, so the hosted server stays the
 single source of truth. The source of the bridge is
 [bowmark-ai/mcp](https://github.com/bowmark-ai/mcp).
