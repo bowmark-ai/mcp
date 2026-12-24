@@ -31,19 +31,6 @@ Jigs: small pages built on Bowmark and published for anyone to use. Each one run
 
 > Compare USPS and UPS prices to ship a 3 lb box of shoes from ZIP 94103 to ZIP 10001, and tell me which service is cheapest and what it costs right now.
 
-## Common jobs
-
-- [Call a website that has no public API](https://bowmark.ai/use-cases/websites-without-an-api)
-- [Turn websites into typed functions your agent can call](https://bowmark.ai/use-cases/websites-as-typed-functions)
-- [Let an agent log into websites on your behalf](https://bowmark.ai/use-cases/ai-agent-log-into-websites)
-- [Use websites without running a browser yourself](https://bowmark.ai/use-cases/ai-agent-use-websites-without-running-browser)
-- [Give an LLM live web data over MCP](https://bowmark.ai/use-cases/best-mcp-server-live-web-data)
-- [Search flights and hotels](https://bowmark.ai/use-cases/flights-and-hotels)
-- [Check prices and stock across shopping sites](https://bowmark.ai/use-cases/shopping-prices)
-- [Give a LangChain agent access to websites](https://bowmark.ai/use-cases/langchain-agent-website-access)
-- [Compare with Browserbase](https://bowmark.ai/use-cases/browserbase-alternatives-for-ai-agents)
-- [Compare with Firecrawl when the agent has to act on a page](https://bowmark.ai/use-cases/firecrawl-alternatives-for-actions)
-
 Some MCP hosts only speak **stdio** (browser-use, and many self-built agent
 stacks). This repo holds two thin stdio bridges to the same hosted server, one
 per ecosystem:
@@ -95,6 +82,19 @@ If your host speaks streamable HTTP, skip the bridge entirely and connect to
 Env (both bridges): `BOWMARK_API_KEY` (**required** — create one at
 [bowmark.ai/dashboard/keys](https://bowmark.ai/dashboard/keys)) and `BOWMARK_MCP_URL`
 (target override).
+
+## Common jobs
+
+- [Call a website that has no public API](https://bowmark.ai/use-cases/websites-without-an-api)
+- [Turn websites into typed functions your agent can call](https://bowmark.ai/use-cases/websites-as-typed-functions)
+- [Let an agent log into websites on your behalf](https://bowmark.ai/use-cases/ai-agent-log-into-websites)
+- [Use websites without running a browser yourself](https://bowmark.ai/use-cases/ai-agent-use-websites-without-running-browser)
+- [Give an LLM live web data over MCP](https://bowmark.ai/use-cases/best-mcp-server-live-web-data)
+- [Search flights and hotels](https://bowmark.ai/use-cases/flights-and-hotels)
+- [Check prices and stock across shopping sites](https://bowmark.ai/use-cases/shopping-prices)
+- [Give a LangChain agent access to websites](https://bowmark.ai/use-cases/langchain-agent-website-access)
+- [Compare with Browserbase](https://bowmark.ai/use-cases/browserbase-alternatives-for-ai-agents)
+- [Compare with Firecrawl when the agent has to act on a page](https://bowmark.ai/use-cases/firecrawl-alternatives-for-actions)
 
 ## 2.0.0 — the tools changed
 
