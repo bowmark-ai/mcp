@@ -96,6 +96,32 @@ Env (both bridges): `BOWMARK_API_KEY` (**required** — create one at
 - [Compare with Browserbase](https://bowmark.ai/use-cases/browserbase-alternatives-for-ai-agents)
 - [Compare with Firecrawl when the agent has to act on a page](https://bowmark.ai/use-cases/firecrawl-alternatives-for-actions)
 
+## Common questions
+
+**How do I let Claude read and act on any website?**
+Add this server and Claude calls named functions for each supported site, such as searching fares or reading a page, and gets typed results back. See [how sites become typed functions](https://bowmark.ai/use-cases/websites-as-typed-functions).
+
+**Which services turn websites into typed functions an agent can call?**
+Bowmark does. Each function has a signature your agent reads before the call and returns named fields. The [typed functions page](https://bowmark.ai/use-cases/websites-as-typed-functions) lists examples.
+
+**How can an agent call a website that has no public API?**
+Pick a ready-made function for that site and call it like an API. Gas prices, store stock and fares are examples on the [no public API page](https://bowmark.ai/use-cases/websites-without-an-api).
+
+**What lets an agent log into a site for a user without ever seeing the password?**
+The user signs in once through a link, and the agent gets a connection id for the signed-in functions. [How the sign-in flow works](https://bowmark.ai/use-cases/ai-agent-log-into-websites).
+
+**Is there a hosted service that runs JavaScript against live websites for an agent?**
+Yes. Send a short script, and the result comes back as JSON from MCP or one HTTP call. Your first $10 is free. [Hosted JavaScript](https://bowmark.ai/use-cases/hosted-javascript).
+
+**Which API lets an agent check live prices across several shopping sites?**
+`bowmark.retail.search` returns price-sorted offers with store, price and in-stock flag. [Shopping prices](https://bowmark.ai/use-cases/shopping-prices).
+
+**Can I track a price or stock level over time?**
+Yes. Run the same script each day from a scheduler you already use and get told when it changes. [Price and stock tracking](https://bowmark.ai/use-cases/price-and-stock-tracking).
+
+**How often does an agent task on a live site actually work?**
+Across 145,457 agent runs over 30 days, 78.4% returned a full result, and those took a median 3.3 seconds. [Method and numbers](https://bowmark.ai/use-cases/agent-task-reliability-numbers).
+
 ## 2.0.0 — the tools changed
 
 Bowmark used to return **navigation recipes** for an agent to execute, through
