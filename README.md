@@ -29,7 +29,7 @@ library needs no key; `run` needs a Bowmark account, which starts with a free $1
 
 Jigs: small pages built on Bowmark and published for anyone to use. Each one runs with your own logins on the sites it lists, and your agent can search, open and publish them. Browse the store at https://bowmark.ai/jigs.
 
-**Try it.** Once Bowmark is connected, paste this into your agent:
+**Try it.** Sign in first (the connect address above opens a sign-in page), or set `BOWMARK_API_KEY` for stdio with a key from [bowmark.ai/dashboard/keys](https://bowmark.ai/dashboard/keys). This prompt calls `run`, which needs an account. Then paste it into your agent:
 
 > Compare USPS and UPS prices to ship a 3 lb box of shoes from ZIP 94103 to ZIP 10001, and tell me which service is cheapest and what it costs right now.
 
@@ -81,7 +81,7 @@ refusing to serve over.
 If your host speaks streamable HTTP, skip the bridge entirely and connect to
 `https://api.bowmark.ai/mcp/claude-connector/r/pkg-bowmark-mcp` (it opens a sign-in page; with an API key, send `Authorization: Bearer <key>` instead).
 
-Env (both bridges): `BOWMARK_API_KEY` (**required** — create one at
+Env (both bridges): `BOWMARK_API_KEY` (**needed for `run`**; the bridge starts and reads the library without it. Create one at
 [bowmark.ai/dashboard/keys](https://bowmark.ai/dashboard/keys)) and `BOWMARK_MCP_URL`
 (target override).
 
