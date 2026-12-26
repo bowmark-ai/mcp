@@ -1,7 +1,7 @@
 {
   "name": "bowmark-mcp",
   "version": "2.1.2",
-  "description": "Compatibility forwarder. The Bowmark stdio MCP bridge now ships as @bowmark/mcp; this package re-execs it so every config already in the wild keeps working.",
+  "description": "Compatibility forwarder for the Bowmark MCP server for web data. The stdio MCP bridge now ships as @bowmark/mcp; this package re-execs it so every config already in the wild keeps working.",
   "license": "UNLICENSED",
   "author": "Bowmark AI <christopher@bowmark.ai>",
   "homepage": "https://bowmark.ai",
@@ -13,6 +13,9 @@
   "keywords": [
     "mcp",
     "model-context-protocol",
+    "mcp-server",
+    "web-scraping",
+    "web-data",
     "bowmark"
   ],
   "type": "module",

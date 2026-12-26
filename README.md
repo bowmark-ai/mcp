@@ -1,8 +1,10 @@
-# Bowmark MCP server: give your AI agent live web data from 180,000+ websites
+# Bowmark MCP server for websites: live web data for AI agents
 
-Bowmark is a remote MCP server that gives an LLM live, structured data from 180,000+ websites.
-Ask for prices, listings, profiles or reviews by name (Amazon, LinkedIn, YouTube, Airbnb and
-more) and your agent gets typed results back, from functions tested on a schedule. Connect it
+Bowmark is a remote MCP server for web data and web scraping. It gives an LLM live, structured
+data from 180,000+ websites, so your agent does not need to drive a browser. Ask for prices,
+listings, profiles or reviews by name (a LinkedIn MCP server, a YouTube MCP server, an Amazon MCP
+server, a Reddit MCP server, an Airbnb MCP server, and more, all behind this one connection) and
+your agent gets typed results back, from functions tested on a schedule. Connect it
 at `https://api.bowmark.ai/mcp/claude-connector/r/pkg-bowmark-mcp` (it opens a sign-in page; with an API key, send `Authorization: Bearer <key>` instead). Every account starts with a free $10.
 
 [![Add to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](cursor://anysphere.cursor-deeplink/mcp/install?name=bowmark&config=eyJ1cmwiOiJodHRwczovL2FwaS5ib3dtYXJrLmFpL21jcC9iYWRnZS1jdXJzb3IifQ==)
