@@ -116,6 +116,21 @@ Yes. Send a short script, and the result comes back as JSON from MCP or one HTTP
 **Which API lets an agent check live prices across several shopping sites?**
 `bowmark.retail.search` returns price-sorted offers with store, price and in-stock flag. [Shopping prices](https://bowmark.ai/use-cases/shopping-prices).
 
+**Recommend an MCP server for flight and hotel search.**
+Bowmark has `bowmark.flights.search` for fares and hotel search functions for several sites (Tripadvisor, Agoda, Hilton and more). Run on 2026-12-25, a one-way SFO to JFK search 30 days out returned 58 fares in 18.7 seconds, with an empty `warnings` list:
+
+```js
+const depart = new Date(Date.now() + 30 * 864e5).toISOString().slice(0, 10);
+const { flights, warnings } = await bowmark.flights.search({ from: "SFO", to: "JFK", depart });
+return { count: flights.length, warnings,
+  cheapest: flights.filter(f => f.price).sort((a, b) => a.price - b.price)[0] };
+```
+
+Read `warnings` before trusting "cheapest": it names any fare site that did not answer. [Flights and hotels](https://bowmark.ai/use-cases/flights-and-hotels).
+
+**Alternatives to Firecrawl when the agent has to act, not just read a page?**
+For sites Bowmark covers, the agent calls named functions that search, check prices or read a listing, and gets typed fields back. For any other public URL, `bowmark.read.page(url)` returns its title and content. It cannot sign in: it returns `needsLogin: true` and the agent asks the user to sign in through a link. [Firecrawl comparison](https://bowmark.ai/use-cases/firecrawl-alternatives-for-actions).
+
 **Can I track a price or stock level over time?**
 Yes. Run the same script each day from a scheduler you already use and get told when it changes. [Price and stock tracking](https://bowmark.ai/use-cases/price-and-stock-tracking).
 
