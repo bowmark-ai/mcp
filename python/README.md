@@ -40,7 +40,7 @@ Example — any MCP host config:
 ```
 
 If your host speaks streamable HTTP, skip this bridge and connect directly to
-`https://api.bowmark.ai/mcp/r/pkg-pypi`.
+`https://api.bowmark.ai/mcp/claude-connector/r/pkg-pypi` (it opens a sign-in page; with an API key, send `Authorization: Bearer <key>` instead).
 
 ## Environment
 

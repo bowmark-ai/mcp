@@ -51,7 +51,7 @@ notice silently never printed. Measured 2026-08-05.
 `tests/unit/mcp-stdio-node.test.ts` holds both halves.
 
 If your host speaks streamable HTTP, skip this bridge and connect directly to
-`https://api.bowmark.ai/mcp/r/pkg-npm`.
+`https://api.bowmark.ai/mcp/claude-connector/r/pkg-npm` (it opens a sign-in page; with an API key, send `Authorization: Bearer <key>` instead).
 
 ## Environment
 
