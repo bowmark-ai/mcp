@@ -10,7 +10,7 @@ at `https://api.bowmark.ai/mcp/claude-connector/r/pkg-bowmark-mcp` (it opens a s
 [![Add to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](cursor://anysphere.cursor-deeplink/mcp/install?name=bowmark&config=eyJ1cmwiOiJodHRwczovL2FwaS5ib3dtYXJrLmFpL21jcC9iYWRnZS1jdXJzb3IifQ==)
 [![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_Bowmark-0098FF?style=flat-square&logo=visualstudiocode&logoColor=white)](https://vscode.dev/redirect/mcp/install?name=bowmark&config=%7B%22name%22%3A%22bowmark%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fapi.bowmark.ai%2Fmcp%2Fbadge-vscode%22%7D)
 
-[![MCP](https://img.shields.io/badge/MCP-server-000000?style=flat-square)](https://api.bowmark.ai/mcp/r/pkg-bowmark-mcp)
+[![MCP](https://img.shields.io/badge/MCP-server-000000?style=flat-square)](https://api.bowmark.ai/mcp/claude-connector/r/pkg-bowmark-mcp)
 [![npm](https://img.shields.io/npm/v/%40bowmark%2Fmcp?style=flat-square&label=%40bowmark%2Fmcp)](https://www.npmjs.com/package/@bowmark/mcp)
 [![PyPI](https://img.shields.io/pypi/v/bowmark-mcp?style=flat-square)](https://pypi.org/project/bowmark-mcp/)
 
@@ -23,9 +23,10 @@ lmstudio://add_mcp?name=bowmark&config=eyJ1cmwiOiJodHRwczovL2FwaS5ib3dtYXJrLmFpL
 [Bowmark](https://bowmark.ai) turns the interaction-gated web into a **callable
 function library**. An agent reads the library (`get_library`), writes a short
 JavaScript script against it, and sends it to `run`; Bowmark runs it on the live
-sites and hands back the result. The canonical server is
-hosted, streamable HTTP: `https://api.bowmark.ai/mcp/r/pkg-bowmark-mcp`. Reading the
-library needs no key; `run` needs a Bowmark account, which starts with a free $10.
+sites and hands back the result. The canonical server is hosted, streamable
+HTTP: `https://api.bowmark.ai/mcp/claude-connector/r/pkg-bowmark-mcp`. It opens
+a sign-in page (or send `Authorization: Bearer <key>`); `run` needs a Bowmark
+account, which starts with a free $10.
 
 Jigs: small pages built on Bowmark and published for anyone to use. Each one runs with your own logins on the sites it lists, and your agent can search, open and publish them. Browse the store at https://bowmark.ai/jigs.
 

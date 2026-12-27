@@ -5,8 +5,9 @@ anything behind a login. Sites come as a **typed function library**. An agent
 reads the library (`get_library`), writes a short JavaScript script against it,
 and sends it to `run`. Bowmark runs it on the live sites and hands back the
 result. The canonical server is hosted, streamable
-HTTP: `https://api.bowmark.ai/mcp/r/pkg-pypi`. Reading the library needs no key; `run`
-needs a Bowmark account, which starts with a free $10.
+HTTP: `https://api.bowmark.ai/mcp/claude-connector/r/pkg-pypi`. It opens
+a sign-in page (or send `Authorization: Bearer <key>`); `run` needs a Bowmark
+account, which starts with a free $10.
 
 This package is a **thin stdio bridge** to that hosted server, for MCP hosts
 whose client only speaks stdio (for example browser-use's `MCPClient`). Tool
