@@ -5,7 +5,7 @@ data from 180,000+ websites, so your agent does not need to drive a browser. Ask
 listings, profiles or reviews by name (a LinkedIn MCP server, a YouTube MCP server, an Amazon MCP
 server, a Reddit MCP server, an Airbnb MCP server, and more, all behind this one connection) and
 your agent gets typed results back, from functions tested on a schedule. Connect it
-at `https://api.bowmark.ai/mcp/claude-connector/r/pkg-bowmark-mcp` (it opens a sign-in page; with an API key, send `Authorization: Bearer <key>` instead). Every account starts with a free $10.
+at `https://api.bowmark.ai/mcp/claude-connector/r/pkg-bowmark-mcp` (it opens a sign-in page; with an API key, send `Authorization: Bearer <key>` instead). Every account starts with 300 free runs.
 
 [![Add to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](cursor://anysphere.cursor-deeplink/mcp/install?name=bowmark&config=eyJ1cmwiOiJodHRwczovL2FwaS5ib3dtYXJrLmFpL21jcC9iYWRnZS1jdXJzb3IifQ==)
 [![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_Bowmark-0098FF?style=flat-square&logo=visualstudiocode&logoColor=white)](https://vscode.dev/redirect/mcp/install?name=bowmark&config=%7B%22name%22%3A%22bowmark%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fapi.bowmark.ai%2Fmcp%2Fbadge-vscode%22%7D)
@@ -26,7 +26,7 @@ JavaScript script against it, and sends it to `run`; Bowmark runs it on the live
 sites and hands back the result. The canonical server is hosted, streamable
 HTTP: `https://api.bowmark.ai/mcp/claude-connector/r/pkg-bowmark-mcp`. It opens
 a sign-in page (or send `Authorization: Bearer <key>`); `run` needs a Bowmark
-account, which starts with a free $10.
+account, which starts with 300 free runs.
 
 Jigs: small pages built on Bowmark and published for anyone to use. Each one runs with your own logins on the sites it lists, and your agent can search, open and publish them. Browse the store at https://bowmark.ai/jigs.
 
@@ -114,7 +114,7 @@ Pick a ready-made function for that site and call it like an API. Gas prices, st
 The user signs in once through a link, and the agent gets a connection id for the signed-in functions. [How the sign-in flow works](https://bowmark.ai/use-cases/ai-agent-log-into-websites).
 
 **Is there a hosted service that runs JavaScript against live websites for an agent?**
-Yes. Send a short script, and the result comes back as JSON from MCP or one HTTP call. Your first $10 is free. [Hosted JavaScript](https://bowmark.ai/use-cases/hosted-javascript).
+Yes. Send a short script, and the result comes back as JSON from MCP or one HTTP call. Your first 300 runs are free. [Hosted JavaScript](https://bowmark.ai/use-cases/hosted-javascript).
 
 **Which API lets an agent check live prices across several shopping sites?**
 `bowmark.retail.search` returns price-sorted offers with store, price and in-stock flag. [Shopping prices](https://bowmark.ai/use-cases/shopping-prices).

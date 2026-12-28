@@ -4,7 +4,7 @@
 This package is the old name, kept working.
 
 Bowmark lets your AI agent use live websites: prices, quotes, bookings, anything
-behind a login. New accounts start with a free $10 at [bowmark.ai](https://bowmark.ai).
+behind a login. New accounts start with 300 free runs at [bowmark.ai](https://bowmark.ai).
 
 ```jsonc
 // what you have: still works, prints one notice on stderr

@@ -7,7 +7,7 @@ and sends it to `run`. Bowmark runs it on the live sites and hands back the
 result. The canonical server is hosted, streamable
 HTTP: `https://api.bowmark.ai/mcp/claude-connector/r/pkg-pypi`. It opens
 a sign-in page (or send `Authorization: Bearer <key>`); `run` needs a Bowmark
-account, which starts with a free $10.
+account, which starts with 300 free runs.
 
 This package is a **thin stdio bridge** to that hosted server, for MCP hosts
 whose client only speaks stdio (for example browser-use's `MCPClient`). Tool

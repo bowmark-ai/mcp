@@ -13,7 +13,7 @@ flows, and pages behind a login.
 
 ## Install
 
-1. Create a free Bowmark account at https://bowmark.ai/sign-up. It starts with a free $10.
+1. Create a free Bowmark account at https://bowmark.ai/sign-up. It starts with 300 free runs.
 2. Create an API key at https://bowmark.ai/dashboard/keys.
 3. Double-click `bowmark.mcpb` with Claude installed and paste the key when it asks.
 
@@ -29,11 +29,10 @@ Nothing else to install: the bundle runs on the Node that Claude already ships w
 
 ## Pricing
 
-Needs a free Bowmark account: create an API key at https://bowmark.ai/dashboard/keys and paste it when the bundle asks. Every account gets its first $10 of usage free, no card needed. Each call is charged in
-US dollars for the resources it actually used: proxy bandwidth, browser time, captcha
-solves and paid data API requests. Only calls that work are charged, and the price comes
-back with each result. Past $10 a card is needed, and usage is billed as you go. Every
-account has a monthly spend cap, $50 by default. No plans or tiers. Rates are published
+Needs a free Bowmark account: create an API key at https://bowmark.ai/dashboard/keys and paste it when the bundle asks. Every account gets 300 free runs, no card needed. After that, pay $0.009 a run ($0.029
+with an advanced function) or pick a monthly plan from $29. A run that got nothing back
+because the site turned us away or we broke is free. Every
+account has a monthly spend cap, $50 by default. Plans and prices are
 at https://bowmark.ai/docs/pricing.
 
 ## How this bundle works
